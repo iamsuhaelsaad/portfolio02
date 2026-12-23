@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://suhaelsaad.dpdns.org/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://suhaelsaad.dpdns.org/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://suhaelsaad.dpdns.org/profile.jpg</image:loc>
+      <image:title>Md. Suhael Mahmud Saad — Web Developer, Rajshahi</image:title>
+      <image:caption>Md. Suhael Mahmud Saad, web developer in Rajshahi, Bangladesh and CSE student at Varendra University</image:caption>
+    </image:image>
+  </url>
 </urlset>
