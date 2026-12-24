@@ -5,9 +5,9 @@ I am a passionate **Web Developer** from Rajshahi, Bangladesh. I love turning co
 ---
 
 ### 🌐 Connect & Explore
-* **🌍 Portfolio Website:** [Md. Suhael Mahmud Saad On Github](https://iamsuhaelsaad.github.io/portfolio/)
+* **🌍 Portfolio Website:** [suhaelsaad.me](https://suhaelsaad.me/)
 * **💼 LinkedIn:** [Md. Suhael Mahmud Saad on LinkedIn](https://www.linkedin.com/in/md-suhael-mahmud-saad-90575014a)
-* **✉️ Email:** [contact@suhaelsaad.com]
+* **✉️ Email:** [contact@suhaelsaad.me]
 
 ---
 
