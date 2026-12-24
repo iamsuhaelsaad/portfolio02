@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://suhaelsaad.me/sitemap.x
+Sitemap: https://suhaelsaad.me/sitemap.xml
 
 
